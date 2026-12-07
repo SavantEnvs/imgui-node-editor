@@ -1,0 +1,10 @@
+project: savantenvs/imgui-node-editor
+target: fuzz_settings
+duration: 1200
+cmds:
+  - cmd: /mayhem/fuzz_settings
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_settings/testsuite

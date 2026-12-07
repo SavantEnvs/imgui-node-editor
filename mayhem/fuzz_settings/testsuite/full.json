@@ -1,0 +1,1 @@
+{"nodes":{"node:1":{"location":{"x":10,"y":20}},"node:3":{"location":{"x":0,"y":0},"size":{"x":300,"y":200},"group_size":{"x":250,"y":150}}},"selection":["node:1","link:100"],"view":{"scroll":{"x":-150.5,"y":-90.25},"zoom":1.5,"visible_rect":{"min":{"x":0,"y":0},"max":{"x":500,"y":400}}}}
